@@ -1329,7 +1329,7 @@ class FreeBSDDTraceTestSuiteTask(FreeBSDRegressionTestSuiteTask):
 class FreeBSDBoundsSafetyTestSuiteBuildTask(FreeBSDRegressionTestSuiteBuildTask):
     # Needs the devel/llvm-apple package on the build host.
     kernel_config = "GENERIC-BOUNDS_SAFETY"
-    toolchain = "llvm-apple64"
+    toolchain = "llvm-apple"
 
     def run(self, ctx):
         # These LinuxKPI drivers take __typeof__ of a counted_by flexible array
